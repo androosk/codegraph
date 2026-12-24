@@ -1,0 +1,9 @@
+{
+  "name": "@mini/core",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./ports": "./src/ports.ts"
+  }
+}

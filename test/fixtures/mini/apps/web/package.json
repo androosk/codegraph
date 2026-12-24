@@ -1,0 +1,9 @@
+{
+  "name": "@mini/web",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mini/core": "workspace:*",
+    "@mini/files": "workspace:*"
+  }
+}

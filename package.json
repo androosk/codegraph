@@ -1,0 +1,25 @@
+{
+  "name": "codegraph",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Type-resolved code graph for TypeScript and Svelte repos, written in graphify's graph.json format.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "bin": {
+    "codegraph": "./src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "svelte": "^5.53.6",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0"
+  }
+}

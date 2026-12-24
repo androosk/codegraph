@@ -1,0 +1,11 @@
+{
+  "name": "@mini/files",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/adapter.ts"
+  },
+  "dependencies": {
+    "@mini/core": "workspace:*"
+  }
+}
